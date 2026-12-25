@@ -12,4 +12,17 @@ PROBLEMS = {
         ("edge: unclosed", ["("], False),
         ("speed", ["(" * 50000 + ")" * 50000], True),
     ],
+    "length_of_longest_substring": [
+        ("basic", ["abcabcbb"], 3),
+        ("edge: empty", [""], 0),
+        ("edge: repeat behind", ["abba"], 2),
+        ("speed", ["".join(map(chr, range(256, 20256)))], 20000),
+    ],
+    "merge_intervals": [
+        ("basic", [[[1, 3], [2, 6], [8, 10]]], [[1, 6], [8, 10]]),
+        ("edge: unsorted", [[[8, 10], [2, 6], [1, 3]]], [[1, 6], [8, 10]]),
+        ("edge: touching", [[[1, 4], [4, 5]]], [[1, 5]]),
+        ("edge: nested", [[[1, 10], [2, 3]]], [[1, 10]]),
+        ("edge: empty", [[]], []),
+    ],
 }
