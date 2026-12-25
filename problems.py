@@ -25,4 +25,11 @@ PROBLEMS = {
         ("edge: nested", [[[1, 10], [2, 3]]], [[1, 10]]),
         ("edge: empty", [[]], []),
     ],
+      "parking_fee": [
+        ("basic", [61], 400),
+        ("edge: free limit", [30], 0),
+        ("edge: just over", [31], 200),
+        ("edge: daily cap", [600], 1000),
+        ("edge: second day", [1441], 1200),
+    ],
 }
